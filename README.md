@@ -36,7 +36,7 @@ This project presents a statistical and spatial analysis of malaria surveillance
 - Produced GIS-based maps that clearly illustrate spatial variations in malaria risk.
 - Provided evidence-based recommendations to improve malaria prevention and resource allocation.
 
--
+
 
 
 
